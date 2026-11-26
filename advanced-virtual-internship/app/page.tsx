@@ -4,27 +4,27 @@ export default function Home() {
   return (
     <div className="flex flex-col min-h-screen w-full">
       <Navbar />
-      <section id="box-border m-0 p-0">
+      <section id="landing">
         <div className="py-10 w-full">
           <div className="max-w-[1070px] w-full mx-auto px-6">
-            <div className="landing__wrapper">
-              <div className="landing__content">
-                <div className="landing__content__title">
-                  Gain more knowledge <br className="remove--tablet" />
+            <div className="flex flex-col-reverse md:flex-row items-center justify-between gap-6">
+              <div className="w-full">
+                <div className="text-[#032b41] text-[40px] font-bold mb-6 leading-none">
+                  Gain more knowledge <br className="hidden" />
                   in less time
                 </div>
-                <div className="landing__content__subtitle">
+                <div className="text-[394547] text-xl font-light mb-6 leading-normal">
                   Great summaries for busy people,
-                  <br className="remove--tablet" />
+                  <br className="hidden" />
                   individuals who barely have time to read,
-                  <br className="remove--tablet" />
+                  <br className="hidden" />
                   and even people who don’t like to read.
                 </div>
                 <button className="btn home__cta--btn">Login</button>
               </div>
-              <figure className="w-full flex justify-end">
+              <figure className="w-full flex justify-end bg-[#f5f5f5] rounded-lg">
                 <img
-                  className="w-full h-full max-w-[300px]"
+                  className="w-full h-full max-w-[400px] "
                   src="../../landing.png"
                   alt="landing"
                 />
