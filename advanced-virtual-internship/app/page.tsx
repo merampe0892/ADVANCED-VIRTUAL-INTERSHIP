@@ -1,4 +1,7 @@
+import AirFileText from "@/components/AirFileText";
 import Navbar from "../components/Navbar";
+import AirFillBulb from "@/components/AirFillBulb";
+import AirFillAudio from "@/components/AirFillAudio";
 
 export default function Home() {
   return (
@@ -22,10 +25,10 @@ export default function Home() {
                 </div>
                 <button className="btn home__cta--btn">Login</button>
               </div>
-              <figure className="w-full flex justify-end bg-[#f5f5f5] rounded-lg">
+              <figure className="w-full flex justify-end">
                 <img
                   className="w-full h-full max-w-[400px] "
-                  src="../../landing.png"
+                  src="../../landing1.png"
                   alt="landing"
                 />
               </figure>
@@ -34,28 +37,28 @@ export default function Home() {
         </div>
       </section>
       <section id="features">
-        <div className="container">
-          <div className="row">
-            <div className="section__title">
+        <div className="py-10 w-full">
+          <div className="max-w-[1070px] w-full mx-auto px-6">
+            <div className="text-[32px] flex font-bold text-[#032b41] mb-8 justify-center">
               Understand books in few minutes
             </div>
-            <div className="features__wrapper">
-              <div className="features">
-                <div className="features__icon">{/* <AiFillFileText /> */}</div>
+            <div className="grid grid-cols-3 gap-10 mb-24">
+              <div className="flex flex-col mb-2 color-[#032b41] text-center">
+                <div className="flex justify-center mb-2 color-[#032b41]"><AirFileText /></div>
                 <div className="features__title">Read or listen</div>
                 <div className="features__sub--title">
                   Save time by getting the core ideas from the best books.
                 </div>
               </div>
-              <div className="features">
-                <div className="features__icon">{/* <AiFillBulb /> */}</div>
+              <div className="flex flex-col mb-2 color-[#032b41] text-center">
+                <div className="features__icon"><AirFillBulb /></div>
                 <div className="features__title">Find your next read</div>
                 <div className="features__sub--title">
                   Explore book lists and personalized recommendations.
                 </div>
               </div>
-              <div className="features">
-                <div className="features__icon">{/* <AiFillAudio /> */}</div>
+              <div className="flex flex-col mb-2 color-[#032b41] text-center">
+                <div className="features__icon"><AirFillAudio /></div>
                 <div className="features__title">Briefcasts</div>
                 <div className="features__sub--title">
                   Gain valuable insights from briefcasts

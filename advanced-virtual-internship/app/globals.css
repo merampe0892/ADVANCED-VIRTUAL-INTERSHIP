@@ -6,6 +6,10 @@
   overflow-x: hidden;
 } */
 
+/* @theme {
+  --container: w-full py-10
+} */
+
 
 
 button {
@@ -24,17 +28,17 @@ button:disabled {
   opacity: 0.65;
 }
 
-.row {
+/* .row {
   max-width: 1070px;
   width: 100%;
   margin: 0 auto;
   padding: 0 24px;
-}
+} */
 
-.container {
+/* .container {
   padding: 40px 0;
   width: 100%;
-}
+} */
 
 .btn {
   background-color: #2bd97c;
@@ -112,19 +116,7 @@ button:disabled {
 } */
 
 /* FEATURES */
-.features__wrapper {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 40px;
-  margin-bottom: 96px;
-}
 
-.features {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  text-align: center;
-}
 
 .features__icon {
   display: flex;
