@@ -10,17 +10,17 @@ export default function Home() {
       <section id="landing">
         <div className="py-10 w-full">
           <div className="max-w-[1070px] w-full mx-auto px-6">
-            <div className="flex flex-col-reverse md:flex-row items-center justify-between gap-6">
+            <div className="flex">
               <div className="w-full">
                 <div className="text-[#032b41] text-[40px] font-bold mb-6 leading-none">
-                  Gain more knowledge <br className="hidden" />
+                  Gain more knowledge <br/>
                   in less time
                 </div>
                 <div className="text-[394547] text-xl font-light mb-6 leading-normal">
                   Great summaries for busy people,
-                  <br className="hidden" />
+                  <br/>
                   individuals who barely have time to read,
-                  <br className="hidden" />
+                  <br/>
                   and even people who don’t like to read.
                 </div>
                 <button className="btn home__cta--btn">Login</button>
@@ -39,50 +39,50 @@ export default function Home() {
       <section id="features">
         <div className="py-10 w-full">
           <div className="max-w-[1070px] w-full mx-auto px-6">
-            <div className="text-[32px] flex font-bold text-[#032b41] mb-8 justify-center">
+            <div className="text-[32px] text-center font-bold text-[#032b41] mb-8">
               Understand books in few minutes
             </div>
             <div className="grid grid-cols-3 gap-10 mb-24">
-              <div className="flex flex-col mb-2 color-[#032b41] text-center">
-                <div className="flex justify-center mb-2 color-[#032b41]"><AirFileText /></div>
-                <div className="features__title">Read or listen</div>
-                <div className="features__sub--title">
+              <div className="flex flex-col align-center text-center">
+                <div className="flex justify-center mb-2 text-[#032b41]"><AirFileText /></div>
+                <div className="text-2xl text-[#032b41] mb-4 font-semibold">Read or listen</div>
+                <div className="text-lg text-[#032b41] font-light">
                   Save time by getting the core ideas from the best books.
                 </div>
               </div>
-              <div className="flex flex-col mb-2 color-[#032b41] text-center">
-                <div className="features__icon"><AirFillBulb /></div>
-                <div className="features__title">Find your next read</div>
-                <div className="features__sub--title">
+              <div className="flex flex-col align-center text-center">
+                <div className="flex justify-center mb-2 text-[#032b41]"><AirFillBulb /></div>
+                <div className="text-2xl text-[#032b41] mb-4 font-semibold">Find your next read</div>
+                <div className="text-lg text-[#032b41] font-light">
                   Explore book lists and personalized recommendations.
                 </div>
               </div>
-              <div className="flex flex-col mb-2 color-[#032b41] text-center">
-                <div className="features__icon"><AirFillAudio /></div>
-                <div className="features__title">Briefcasts</div>
-                <div className="features__sub--title">
+              <div className="flex flex-col align-center text-center">
+                <div className="flex justify-center mb-2 text-[#032b41]"><AirFillAudio /></div>
+                <div className="text-2xl text-[#032b41] mb-4 font-semibold">Briefcasts</div>
+                <div className="text-lg text-[#032b41] font-light">
                   Gain valuable insights from briefcasts
                 </div>
               </div>
             </div>
-            <div className="statistics__wrapper">
-              <div className="statistics__content--header">
-                <div className="statistics__heading">
+            <div className="flex gap-20 mb-24">
+              <div className="w-full flex flex-col justify-center">
+                <div className="text-[32px]/9 text-[#6b757b] font-semibold mb-4">
                   Enhance your knowledge
                 </div>
-                <div className="statistics__heading">
+                <div className="text-[32px]/9 text-[#6b757b] font-semibold mb-4">
                   Achieve greater success
                 </div>
-                <div className="statistics__heading">Improve your health</div>
-                <div className="statistics__heading">
+                <div className="text-[32px]/9 text-[#6b757b] font-semibold mb-4">Improve your health</div>
+                <div className="text-[32px]/9 text-[#6b757b] font-semibold mb-4">
                   Develop better parenting skills
                 </div>
-                <div className="statistics__heading">Increase happiness</div>
-                <div className="statistics__heading">
+                <div className="text-[32px]/9 text-[#6b757b] font-semibold mb-4">Increase happiness</div>
+                <div className="text-[32px]/9 text-[#6b757b] font-semibold last:mb-0">
                   Be the best version of yourself!
                 </div>
               </div>
-              <div className="statistics__content--details">
+              <div className="w-full flex flex-col justify-center gap-6 py-10 px-6 bg-[#f1f6f4]">
                 <div className="statistics__data">
                   <div className="statistics__data--number">93%</div>
                   <div className="statistics__data--title">
@@ -206,9 +206,9 @@ export default function Home() {
         </div>
       </section>
       <section id="numbers">
-        <div className="container">
-          <div className="row">
-            <div className="section__title">
+        <div className="py-10 w-full">
+          <div className="max-w-[1070px] w-full mx-auto px-6">
+            <div className="text-[32px] text-[#032b41] text-center mb-8 font-bold">
               Start growing with Summarist now
             </div>
             <div className="numbers__wrapper">
@@ -240,81 +240,81 @@ export default function Home() {
           </div>
         </div>
       </section>
-      <section id="footer">
-        <div className="container">
-          <div className="row">
-            <div className="footer__top--wrapper">
-              <div className="footer__block">
-                <div className="footer__link--title">Actions</div>
+      <section className="bg-[#f1f6f4]">
+        <div className="py-10 w-full">
+          <div className="max-w-[1070px] w-full mx-auto px-6">
+            <div className="relative flex justify-between text-sm mt-8 mx-auto mb-16">
+              <div className="z-1">
+                <div className="font-bold mb-4 text-lg text-[#032b41]">Actions</div>
                 <div>
-                  <div className="footer__link--wrapper">
-                    <a className="footer__link">Summarist Magazine</a>
+                  <div className="mb-3 leading-none">
+                    <a className="text-[#294547] text-sm/leading cursor-not-allowed">Summarist Magazine</a>
                   </div>
-                  <div className="footer__link--wrapper">
-                    <a className="footer__link">Cancel Subscription</a>
+                  <div className="mb-3 leading-none">
+                    <a className="text-[#294547] text-sm/leading cursor-not-allowed">Cancel Subscription</a>
                   </div>
-                  <div className="footer__link--wrapper">
-                    <a className="footer__link">Help</a>
+                  <div className="mb-3 leading-none">
+                    <a className="text-[#294547] text-sm/leading cursor-not-allowed">Help</a>
                   </div>
-                  <div className="footer__link--wrapper">
-                    <a className="footer__link">Contact us</a>
+                  <div className="leading-none">
+                    <a className="text-[#294547] text-sm/leading cursor-not-allowed">Contact us</a>
                   </div>
                 </div>
               </div>
-              <div className="footer__block">
-                <div className="footer__link--title">Useful Links</div>
+              <div className="z-1">
+                <div className="font-bold mb-4 text-lg text-[#032b41]">Useful Links</div>
                 <div>
-                  <div className="footer__link--wrapper">
-                    <a className="footer__link">Pricing</a>
+                  <div className="mb-3 leading-none">
+                    <a className="text-[#294547] text-sm/leading cursor-not-allowed">Pricing</a>
                   </div>
-                  <div className="footer__link--wrapper">
-                    <a className="footer__link">Summarist Business</a>
+                  <div className="mb-3 leading-none">
+                    <a className="text-[#294547] text-sm/leading cursor-not-allowed">Summarist Business</a>
                   </div>
-                  <div className="footer__link--wrapper">
-                    <a className="footer__link">Gift Cards</a>
+                  <div className="mb-3 leading-none">
+                    <a className="text-[#294547] text-sm/leading cursor-not-allowed">Gift Cards</a>
                   </div>
-                  <div className="footer__link--wrapper">
-                    <a className="footer__link">Authors & Publishers</a>
+                  <div className="leading-none">
+                    <a className="text-[#294547] text-sm/leading cursor-not-allowed">Authors & Publishers</a>
                   </div>
                 </div>
               </div>
-              <div className="footer__block">
-                <div className="footer__link--title">Company</div>
+              <div className="z-1">
+                <div className="font-bold mb-4 text-lg text-[#032b41]">Company</div>
                 <div>
-                  <div className="footer__link--wrapper">
-                    <a className="footer__link">About</a>
+                  <div className="mb-3 leading-none">
+                    <a className="text-[#294547] text-sm/leading cursor-not-allowed">About</a>
                   </div>
-                  <div className="footer__link--wrapper">
-                    <a className="footer__link">Careers</a>
+                  <div className="mb-3 leading-none">
+                    <a className="text-[#294547] text-sm/leading cursor-not-allowed">Careers</a>
                   </div>
-                  <div className="footer__link--wrapper">
-                    <a className="footer__link">Partners</a>
+                  <div className="mb-3 leading-none">
+                    <a className="text-[#294547] text-sm/leading cursor-not-allowed">Partners</a>
                   </div>
-                  <div className="footer__link--wrapper">
-                    <a className="footer__link">Code of Conduct</a>
+                  <div className="leading-none">
+                    <a className="text-[#294547] text-sm/leading cursor-not-allowed">Code of Conduct</a>
                   </div>
                 </div>
               </div>
-              <div className="footer__block">
-                <div className="footer__link--title">Other</div>
+              <div className="z-1">
+                <div className="font-bold mb-4 text-lg text-[#032b41]">Other</div>
                 <div>
-                  <div className="footer__link--wrapper">
-                    <a className="footer__link">Sitemap</a>
+                  <div className="mb-3 leading-none">
+                    <a className="text-[#294547] text-sm/leading cursor-not-allowed">Sitemap</a>
                   </div>
-                  <div className="footer__link--wrapper">
-                    <a className="footer__link">Legal Notice</a>
+                  <div className="mb-3 leading-none">
+                    <a className="text-[#294547] text-sm/leading cursor-not-allowed">Legal Notice</a>
                   </div>
-                  <div className="footer__link--wrapper">
-                    <a className="footer__link">Terms of Service</a>
+                  <div className="mb-3 leading-none">
+                    <a className="text-[#294547] text-sm/leading cursor-not-allowed">Terms of Service</a>
                   </div>
-                  <div className="footer__link--wrapper">
-                    <a className="footer__link">Privacy Policies</a>
+                  <div className="leading-none">
+                    <a className="text-[#294547] text-sm/leading cursor-not-allowed">Privacy Policies</a>
                   </div>
                 </div>
               </div>
             </div>
-            <div className="footer__copyright--wrapper">
-              <div className="footer__copyright">
+            <div className="flex justify-center align-center">
+              <div className="text-[#032b41] font-semibold">
                 Copyright &copy; 2023 Summarist.
               </div>
             </div>
