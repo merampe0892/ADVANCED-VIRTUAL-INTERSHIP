@@ -2,6 +2,10 @@ import AirFileText from "@/components/AirFileText";
 import Navbar from "../components/Navbar";
 import AirFillBulb from "@/components/AirFillBulb";
 import AirFillAudio from "@/components/AirFillAudio";
+import BiCrown from "@/components/BiCrown";
+import BsStarFill from "@/components/BsStarFill";
+import BsStarHalf from "@/components/BsStarHalf";
+import RiLeafLine from "@/components/RiLeafLine";
 
 export default function Home() {
   return (
@@ -211,28 +215,28 @@ export default function Home() {
             <div className="text-[32px] text-[#032b41] text-center mb-8 font-bold">
               Start growing with Summarist now
             </div>
-            <div className="numbers__wrapper">
-              <div className="numbers">
-                <div className="numbers__icon">{/* <BiCrown /> */}</div>
-                <div className="numbers__title">3 Million</div>
-                <div className="numbers__sub--title">
+            <div className="grid grid-cols-3 gap-10">
+              <div className="bg-[#d7e9ff] flex flex-col items-center text-center p-6 pb-10 rounded-xl">
+                <div className="flex align-center gap-1"><BiCrown /></div>
+                <div className="text-[40px] text-[#032b41] font-bold mb-4">3 Million</div>
+                <div className="text-[#394547] font-light">
                   Downloads on all platforms
                 </div>
               </div>
-              <div className="numbers">
-                <div className="numbers__icon numbers__star--icon">
-                  {/* <BsStarFill />
-                <BsStarHalf /> */}
+              <div className="bg-[#d7e9ff] flex flex-col items-center text-center p-6 pb-10 rounded-xl">
+                <div className="flex align-center h-12 gap-1">
+                  <BsStarFill />
+                  <BsStarHalf />
                 </div>
-                <div className="numbers__title">4.5 Stars</div>
-                <div className="numbers__sub--title">
+                <div className="text-[40px] text-[#032b41] font-bold mb-4">4.5 Stars</div>
+                <div className="text-[#394547] font-light">
                   Average ratings on iOS and Google Play
                 </div>
               </div>
-              <div className="numbers">
-                <div className="numbers__icon">{/* <RiLeafLine /> */}</div>
-                <div className="numbers__title">97%</div>
-                <div className="numbers__sub--title">
+              <div className="bg-[#d7e9ff] flex flex-col items-center text-center p-6 pb-10 rounded-xl">
+                <div className="flex align-center h-12 gap-1"><RiLeafLine /></div>
+                <div className="text-[40px] text-[#032b41] font-bold mb-4">97%</div>
+                <div className="text-[#394547] font-light">
                   Of Summarist members create a better reading habit
                 </div>
               </div>
